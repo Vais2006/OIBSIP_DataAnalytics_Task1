@@ -1,6 +1,9 @@
 # OIBSIP_DataAnalytics_Task1
 # Exploratory Data Analysis on Retail Sales Data
 
+**Level:** Level 1  
+**Task:** Task 1
+
 Did an Exploratory Data Analysis (EDA) on the retail sales data to study sales patterns, purchase behavior, and other business insights through Python, Pandas, Matplotlib, and Seaborn.
 
 ## Description
